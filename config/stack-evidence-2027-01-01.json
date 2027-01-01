@@ -787,6 +787,13 @@
       "integrity": "sha512-o0LryCQhmrpQZJtU15960PDJP4OWz534SjSA/o1OyQtMlPwlJE/ZUMmLGVA3MWIz8SOA/LyyAoNwq99yLTfGSg==",
       "source": "https://registry.npmjs.org/@voidzero-dev%2fvite-plus-darwin-arm64"
     },
+    "amaro": {
+      "version": "2.0.1",
+      "published": "2026-12-11T15:31:35.775Z",
+      "latest_tag": "2.0.1",
+      "integrity": "sha512-S9M5pDRGgw4RZ23Rcbt7Sy7Q6agtoP1sQZ6X//kkupk5GcAN4Ajm3bAvWtwAqKVMxkUo7TepVuRntbPGVXL6YA==",
+      "source": "https://registry.npmjs.org/amaro"
+    },
     "animejs": {
       "version": "5.1.0",
       "published": "2026-12-16T09:00:41.075Z",

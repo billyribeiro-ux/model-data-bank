@@ -35,6 +35,7 @@
 !/harnesses/rust-workspace/wasm_check/src/lib.rs
 !/harnesses/svelte-ts-sandbox/package.json
 !/harnesses/svelte-ts-sandbox/pnpm-lock.yaml
+!/harnesses/svelte-ts-sandbox/pnpm-workspace.yaml
 !/harnesses/svelte-ts-sandbox/tsconfig.json
 !/harnesses/svelte-ts-sandbox/verify_ts_project.mjs
 !/scripts/verify_code_blocks.mjs
