@@ -1,0 +1,3 @@
+[workspace]
+resolver = "3"
+members = ["native_check", "wasm_check"]
