@@ -1,0 +1,76 @@
+{
+  "schema_version": "model-data-bank-contract-v1",
+  "stack_lock_jan_2027": {
+    "verified_at": "2027-01-01",
+    "package_manager": "pnpm + vp (vite-plus); never npm/npx/yarn/bun",
+    "node": "26.15.1",
+    "svelte": "5.64.0",
+    "sveltekit": "3.7.1",
+    "vite_plus": "1.12.0",
+    "vite": "8.4.6",
+    "typescript": "7.1.2",
+    "oxlint": "1.100.0",
+    "valibot": "1.6.0",
+    "drizzle_orm": "0.45.4",
+    "better_auth": "1.7.32",
+    "bits_ui": "2.24.5",
+    "runed": "0.38.0",
+    "gsap": "3.15.1",
+    "three": "0.188.0",
+    "ogl": "1.0.11",
+    "lenis": "1.3.32",
+    "tempus": "1.0.0",
+    "animejs": "5.1.0",
+    "pixi_js": "8.24.0",
+    "ioredis": "6.2.0",
+    "tanstack_svelte_table": "9.3.8",
+    "playwright": "1.66.1",
+    "vitest": "5.1.2",
+    "rust_edition": "2024",
+    "rustc": "1.101.0",
+    "rust_targets": [
+      "native",
+      "wasm32-unknown-unknown"
+    ],
+    "pnpm": "12.31.0"
+  },
+  "domains": [
+    "svelte5-sveltekit",
+    "database-auth-backend",
+    "rust-backend",
+    "rust-fullstack-wasm",
+    "animations-motion-webgl",
+    "design-ui-enterprise",
+    "vlm-visual-critique",
+    "testing-playwright-vitest",
+    "multiturn-agent-tools",
+    "code-review-auditor"
+  ],
+  "hard_bans_in_gold_assistant_outputs": {
+    "packages_and_tools": [
+      "svelte-check",
+      "curtainsjs",
+      "lucide-svelte",
+      "lucide-react",
+      "tailwindcss",
+      "@tailwindcss/vite",
+      "svelte/store",
+      "$app/stores"
+    ],
+    "legacy_svelte4_syntax": [
+      "export let ",
+      "createEventDispatcher",
+      "on:click",
+      "on:input",
+      "on:submit",
+      "<slot"
+    ],
+    "data_hygiene_hazards": [
+      "inline_<think>_with_empty_reasoning_content",
+      "base64_media_blobs",
+      "synthetic_dataset_id_headers_(//! V\\d+)",
+      "missing_or_corrupt_vlm_image",
+      "eval_firewall_5gram_jaccard_ge_0.5"
+    ]
+  }
+}
