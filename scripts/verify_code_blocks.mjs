@@ -5,10 +5,11 @@
  * Writes JSONL to stdout: { id, ok, errors: [str], svelte_checked, ts_checked }
  */
 import readline from "node:readline";
-import { createRequire, stripTypeScriptTypes } from "node:module";
+import { createRequire } from "node:module";
 
 const require = createRequire(new URL("../harnesses/svelte-ts-sandbox/package.json", import.meta.url));
 const svelteCompiler = require("svelte/compiler");
+const { transformSync } = require("amaro");
 
 const rl = readline.createInterface({ input: process.stdin, crlfDelay: Infinity });
 
@@ -49,9 +50,11 @@ rl.on("line", (line) => {
     if (!code || code.trim().length < 10) continue;
     tsChecked++;
     try {
-      stripTypeScriptTypes(code, { mode: "strip" });
+      transformSync(code, { mode: "strip-only" });
     } catch (err) {
-      const codeName = err?.code || "syntax_err";
+      const codeName = err?.code === "UnsupportedSyntax"
+        ? "ERR_UNSUPPORTED_TYPESCRIPT_SYNTAX"
+        : "ERR_INVALID_TYPESCRIPT_SYNTAX";
       errors.push(`ts_parse_err:${codeName}`);
     }
   }
